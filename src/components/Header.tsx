@@ -19,17 +19,14 @@ export default function Header() {
         <div className="mt-4 sm:mt-4 md:mt-6 lg:mt-8 rounded-2xl bg-purple-900/80 backdrop-blur-xl border border-purple-300/40 shadow-md transition-all duration-500">
           <div className="flex justify-between items-center h-16 lg:h-20 px-6">
             {/* Logo / Brand */}
-            <Link href="/" className="relative z-10 flex items-center space-x-3">
+            <Link href="/" className="relative z-10 flex items-center space-x-3 p-2">
               <Image
-                src="/assets/logo/fortuneforge-logo.png"
+                src="/navLogo.png"
                 alt="FortuneForge Logo"
                 width={140}
                 height={40}
-                className="h-10 w-auto object-contain"
+                className="h-24 w-auto object-contain"
               />
-              <span className="text-white text-xl font-semibold hidden sm:block">
-                FortuneForge
-              </span>
             </Link>
 
             {/* Desktop Navigation */}

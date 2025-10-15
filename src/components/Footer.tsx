@@ -32,7 +32,7 @@ export default function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
               <img
-                src="/assets/logo/fortuneforge-logo.png"
+                src="/Logo.png"
                 alt="FortuneForge Logo"
                 className="h-10 w-auto"
               />
@@ -84,7 +84,6 @@ export default function Footer() {
                 <MapPin className="h-5 w-5 text-purple-300 mt-1 flex-shrink-0" />
                 <p className="text-purple-200 text-sm">
                   FortuneForge HQ<br />
-                  Mohali, Punjab, India
                 </p>
               </div>
               <div className="flex items-center space-x-3">
