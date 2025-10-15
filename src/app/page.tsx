@@ -1,11 +1,11 @@
-import Image from "next/image";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-    <div className="text-3xl">
-      Hellow Fortune
-    </div>
+    <div className="min-h-screen bg-gradient-to-b from-purple-900 via-black to-black text-white">
+    <Header />
+    <Footer />
     </div>
   );
 }
