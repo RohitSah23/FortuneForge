@@ -83,8 +83,8 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.2 }}
             className="text-base sm:text-lg md:text-xl lg:text-2xl text-purple-100 max-w-3xl mx-auto leading-relaxed"
           >
-            Step into the world of <span className="font-semibold text-purple-300">FortuneForge</span> — 
-            where skill, strategy, and a touch of luck help you earn real rewards and forge legendary NFTs.
+            Step into the world's of <span className="font-semibold text-purple-300">FortuneForge</span> — 
+            where skill, strategy, and a touch of luck help you earn real rewards and forge legendary NFT's.
           </motion.p>
         </motion.div>
 

@@ -43,7 +43,7 @@ export default function Footer() {
             <p className="text-purple-200 text-sm leading-relaxed">
               Forge your destiny through play.  
               Earn, collect, and trade unique NFTs in the  
-              world of FortuneForge — where luck meets strategy.
+              World of FortuneForge — where luck meet strategy.
             </p>
             <div className="flex flex-wrap gap-3">
               {socialLinks.map((social) => (
